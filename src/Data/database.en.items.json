@@ -1,8 +1,8 @@
 {
   "itar_pir_l_addon": {
     "item": "itar_pir_l_addon",
-    "name": "Pirackie ubranie",
-    "description": "Pirackie ubranie",
+    "name": "Pirate clothes",
+    "description": "Pirate clothes",
     "values": [
       [
         "Blunt protection",
@@ -67,8 +67,8 @@
   },
   "itar_ranger_addon": {
     "item": "itar_ranger_addon",
-    "name": "Zbroja Wodnego Kręgu",
-    "description": "Zbroja Wodnego Kręgu",
+    "name": "Ring of Water armor",
+    "description": "Ring of Water armor",
     "values": [
       [
         "Blunt protection",
@@ -100,8 +100,8 @@
   },
   "itar_kdw_l_addon": {
     "item": "itar_kdw_l_addon",
-    "name": "Lekka toga Maga Wody",
-    "description": "Lekka toga Maga Wody",
+    "name": "Light Water Mage robe",
+    "description": "Light Water Mage robe",
     "values": [
       [
         "Blunt protection",
@@ -10164,8 +10164,8 @@
   },
   "itru_deathbolt": {
     "item": "itru_deathbolt",
-    "name": "Pocisk śmierci",
-    "description": "Pocisk śmierci",
+    "name": "Death Bolt",
+    "description": "Death Bolt",
     "values": [
       [
         "Circle",
@@ -10189,8 +10189,8 @@
   },
   "itru_deathball": {
     "item": "itru_deathball",
-    "name": "Śmiertelna kula",
-    "description": "Śmiertelna kula",
+    "name": "Death Ball",
+    "description": "Death Ball",
     "values": [
       [
         "Circle",
@@ -10214,8 +10214,8 @@
   },
   "itru_concussionbolt": {
     "item": "itru_concussionbolt",
-    "name": "Pocisk nieprzytomności",
-    "description": "Pocisk nieprzytomności",
+    "name": "Concussion Bolt",
+    "description": "Concussion Bolt",
     "values": [
       [
         "Circle",
@@ -13779,48 +13779,48 @@
   },
   "itar_rod": {
     "item": "itar_rod",
-    "name": "Wędka",
-    "description": "Wędka",
+    "name": "Fishing rod",
+    "description": "Fishing rod",
     "values": [],
     "category": "armor",
     "flags": []
   },
   "itar_scroll": {
     "item": "itar_scroll",
-    "name": "Papier",
-    "description": "Papier",
+    "name": "Paper",
+    "description": "Paper",
     "values": [],
     "category": "armor",
     "flags": []
   },
   "itar_saw": {
     "item": "itar_saw",
-    "name": "Piła",
-    "description": "Piła",
+    "name": "Saw",
+    "description": "Saw",
     "values": [],
     "category": "armor",
     "flags": []
   },
   "itar_knife": {
     "item": "itar_knife",
-    "name": "Nóż",
-    "description": "Nóż",
+    "name": "Knife",
+    "description": "Knife",
     "values": [],
     "category": "armor",
     "flags": []
   },
   "itar_wolfhead": {
     "item": "itar_wolfhead",
-    "name": "Głowa wilka",
-    "description": "Głowa wilka",
+    "name": "Wolf's head",
+    "description": "Wolf's head",
     "values": [],
     "category": "armor",
     "flags": []
   },
   "itar_helmet_sack": {
     "item": "itar_helmet_sack",
-    "name": "Worek na głowę",
-    "description": "Worek na głowę",
+    "name": "Head sack",
+    "description": "Head sack",
     "values": [],
     "category": "armor",
     "flags": []
@@ -14091,8 +14091,8 @@
   },
   "itar_bodowin": {
     "item": "itar_bodowin",
-    "name": "KRA, KRA!",
-    "description": "KRA, KRA!",
+    "name": "CAW, CAW!",
+    "description": "CAW, CAW!",
     "values": [
       [
         "Blunt protection",
@@ -14124,8 +14124,8 @@
   },
   "itar_pir_razor": {
     "item": "itar_pir_razor",
-    "name": "Khajit niczego nie ukradł",
-    "description": "Khajit niczego nie ukradł",
+    "name": "Khajiit stole nothing",
+    "description": "Khajiit stole nothing",
     "values": [
       [
         "Blunt protection",
@@ -19348,8 +19348,8 @@
   },
   "itar_waitress": {
     "item": "itar_waitress",
-    "name": "Kelnerka",
-    "description": "Kelnerka",
+    "name": "Waitress",
+    "description": "Waitress",
     "values": [
       [
         "Blunt protection",
@@ -19381,8 +19381,8 @@
   },
   "itar_km_bau_01": {
     "item": "itar_km_bau_01",
-    "name": "Ubranie",
-    "description": "Ubranie",
+    "name": "Clothes",
+    "description": "Clothes",
     "values": [
       [
         "Blunt protection",
@@ -19414,8 +19414,8 @@
   },
   "itar_km_bau_02": {
     "item": "itar_km_bau_02",
-    "name": "Ubranie",
-    "description": "Ubranie",
+    "name": "Clothes",
+    "description": "Clothes",
     "values": [
       [
         "Blunt protection",
@@ -19447,8 +19447,8 @@
   },
   "itar_km_bau_03": {
     "item": "itar_km_bau_03",
-    "name": "Ubranie",
-    "description": "Ubranie",
+    "name": "Clothes",
+    "description": "Clothes",
     "values": [
       [
         "Blunt protection",
@@ -19480,8 +19480,8 @@
   },
   "itar_km_bau_04": {
     "item": "itar_km_bau_04",
-    "name": "Ubranie",
-    "description": "Ubranie",
+    "name": "Clothes",
+    "description": "Clothes",
     "values": [
       [
         "Blunt protection",
@@ -19513,8 +19513,8 @@
   },
   "itar_km_bau_05": {
     "item": "itar_km_bau_05",
-    "name": "Ubranie",
-    "description": "Ubranie",
+    "name": "Clothes",
+    "description": "Clothes",
     "values": [
       [
         "Blunt protection",
@@ -19546,8 +19546,8 @@
   },
   "itar_km_bau_06": {
     "item": "itar_km_bau_06",
-    "name": "Ubranie",
-    "description": "Ubranie",
+    "name": "Clothes",
+    "description": "Clothes",
     "values": [
       [
         "Blunt protection",
@@ -19579,8 +19579,8 @@
   },
   "itar_km_bau_07": {
     "item": "itar_km_bau_07",
-    "name": "Ubranie",
-    "description": "Ubranie",
+    "name": "Clothes",
+    "description": "Clothes",
     "values": [
       [
         "Blunt protection",
@@ -19612,8 +19612,8 @@
   },
   "itar_kessel_hurt": {
     "item": "itar_kessel_hurt",
-    "name": "Ubranie",
-    "description": "Ubranie",
+    "name": "Clothes",
+    "description": "Clothes",
     "values": [
       [
         "Blunt protection",
@@ -19645,8 +19645,8 @@
   },
   "itar_km_mage_01": {
     "item": "itar_km_mage_01",
-    "name": "Zniszczona szata maga wody",
-    "description": "Stara Szata Maga",
+    "name": "Tattered Water Mage robe",
+    "description": "Old mage's robe",
     "values": [
       [
         "Blunt protection",
@@ -19711,8 +19711,8 @@
   },
   "itar_km_firemage_ghost": {
     "item": "itar_km_firemage_ghost",
-    "name": "Zniszczona szata maga ognia",
-    "description": "Zniszczona szata maga ognia",
+    "name": "Tattered Fire Mage robe",
+    "description": "Tattered Fire Mage robe",
     "values": [
       [
         "Blunt protection",
@@ -35920,7 +35920,7 @@
   },
   "itru_slowdown": {
     "item": "itru_slowdown",
-    "name": "Runa",
+    "name": "Rune",
     "description": "Slowdown\nCircle: 4 | Neutral spell",
     "values": [
       [
@@ -36827,7 +36827,7 @@
   },
   "itru_trade_slowdown": {
     "item": "itru_trade_slowdown",
-    "name": "Runa",
+    "name": "Rune",
     "description": "Slowdown\nCircle: 4 | Neutral spell",
     "values": [
       [
@@ -43146,8 +43146,8 @@
   },
   "itmw_belatedpatron_weapon01": {
     "item": "itmw_belatedpatron_weapon01",
-    "name": "Broń",
-    "description": "Broń\n\nOne-handed weapons",
+    "name": "Weapon",
+    "description": "Weapon\n\nOne-handed weapons",
     "values": [
       [
         "Edge damage",
@@ -43174,8 +43174,8 @@
   },
   "itmw_belatedpatron_weapon02": {
     "item": "itmw_belatedpatron_weapon02",
-    "name": "Broń",
-    "description": "Broń\n\nOne-handed weapons",
+    "name": "Weapon",
+    "description": "Weapon\n\nOne-handed weapons",
     "values": [
       [
         "Edge damage",
@@ -43202,8 +43202,8 @@
   },
   "itmw_belatedpatron_weapon03": {
     "item": "itmw_belatedpatron_weapon03",
-    "name": "Broń",
-    "description": "Broń\n\nOne-handed weapons",
+    "name": "Weapon",
+    "description": "Weapon\n\nOne-handed weapons",
     "values": [
       [
         "Edge damage",
@@ -43230,8 +43230,8 @@
   },
   "itmw_belatedpatron_weapon04": {
     "item": "itmw_belatedpatron_weapon04",
-    "name": "Broń",
-    "description": "Broń\n\nOne-handed weapons",
+    "name": "Weapon",
+    "description": "Weapon\n\nOne-handed weapons",
     "values": [
       [
         "Edge damage",
@@ -43258,8 +43258,8 @@
   },
   "itmw_belatedpatron_weapon05": {
     "item": "itmw_belatedpatron_weapon05",
-    "name": "Broń",
-    "description": "Broń\n\nOne-handed weapons",
+    "name": "Weapon",
+    "description": "Weapon\n\nOne-handed weapons",
     "values": [
       [
         "Edge damage",
@@ -43286,8 +43286,8 @@
   },
   "itmw_belatedpatron_weapon06": {
     "item": "itmw_belatedpatron_weapon06",
-    "name": "Broń",
-    "description": "Broń\n\nOne-handed weapons",
+    "name": "Weapon",
+    "description": "Weapon\n\nOne-handed weapons",
     "values": [
       [
         "Edge damage",
@@ -43314,8 +43314,8 @@
   },
   "itmw_belatedpatron_weapon07": {
     "item": "itmw_belatedpatron_weapon07",
-    "name": "Broń",
-    "description": "Broń\n\nOne-handed weapons",
+    "name": "Weapon",
+    "description": "Weapon\n\nOne-handed weapons",
     "values": [
       [
         "Edge damage",
@@ -43342,8 +43342,8 @@
   },
   "itmw_belatedpatron_weapon08": {
     "item": "itmw_belatedpatron_weapon08",
-    "name": "Broń",
-    "description": "Broń\n\nOne-handed weapons",
+    "name": "Weapon",
+    "description": "Weapon\n\nOne-handed weapons",
     "values": [
       [
         "Edge damage",
@@ -43370,8 +43370,8 @@
   },
   "itmw_belatedpatron_weapon09": {
     "item": "itmw_belatedpatron_weapon09",
-    "name": "Broń",
-    "description": "Broń\n\nOne-handed weapons",
+    "name": "Weapon",
+    "description": "Weapon\n\nOne-handed weapons",
     "values": [
       [
         "Edge damage",
@@ -43398,8 +43398,8 @@
   },
   "itmw_belatedpatron_weapon10": {
     "item": "itmw_belatedpatron_weapon10",
-    "name": "Broń",
-    "description": "Broń\n\nOne-handed weapons",
+    "name": "Weapon",
+    "description": "Weapon\n\nOne-handed weapons",
     "values": [
       [
         "Edge damage",

@@ -10,8 +10,12 @@ import {PinTooltip, ShowPinModal} from "./Pins/PinTooltip";
 import {useModal} from "mui-modal-provider";
 import {HighlightColorAtom, PinColorsAtom, VisitedColorAtom} from "./Pins/PinColors";
 import {useRecoilValue} from "recoil";
+import {langAtom} from "../AppState";
 
-const mapImage = require('../archolos_map.png')
+// the legend is part of the image, so there is one image per legend language
+const mapImageRu = require('../archolos_map.png')
+const mapImageEn = require('../archolos_map.en.png')
+const getMapImage = (lang) => lang === "ru" ? mapImageRu : mapImageEn
 // const containers = require('../containers.json')
 // const minx = -128070.0
 // const maxy = -39108.0
@@ -114,6 +118,7 @@ class RenderState {
 }
 
 export const Map = ({mapId}) => {
+    const lang = useRecoilValue(langAtom)
     const highlightColor = useRecoilValueRef(HighlightColorAtom)
     const visitedColor = useRecoilValueRef(VisitedColorAtom)
 
@@ -135,7 +140,7 @@ export const Map = ({mapId}) => {
     const fetchMapImage = (current, set) => {
         if (current === null) {
             const img = new Image;
-            img.src = mapImage;
+            img.src = getMapImage(lang);
             img.onload = () => {
                 set(img)
             }
@@ -246,7 +251,7 @@ export const Map = ({mapId}) => {
         caretColor: "transparent"
     }}>
         {Boolean(tooltipData) && <AbsTooltip x={tooltipData.pos.x} y={tooltipData.pos.y} data={tooltipData.data}/>}
-        <KitCanvas {...setupGestures()}
+        <KitCanvas key={lang} {...setupGestures()}
                    reDraw={reDraw}
                    fetchRenderData={fetchMapImage}
                    dimensionsCallback={renderState.updateCanvasDimensions}
